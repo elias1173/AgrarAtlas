@@ -1,7 +1,7 @@
 /* Service Worker – macht Agrar Atlas offline nutzbar.
    APP_VERSION hochzählen, wenn sich index.html/Icons ändern.
    DATA_VERSION nur hochzählen, wenn eine neue daten.bin hochgeladen wird. */
-const APP_VERSION='agraratlas-app-v2';
+const APP_VERSION='agraratlas-app-v3';
 const DATA_VERSION='agraratlas-data-v1';
 const APP_FILES=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png'];
 const isData=u=>new URL(u,location.href).pathname.endsWith('/daten.bin');
